@@ -37,90 +37,92 @@ Customize Markify's behavior through the Options dialog and configuration files.
 7 built-in color themes with carefully curated palettes:
 
 ### VS Code Dark (Default)
-```
-Background:    #1e1e1e  ████  Dark charcoal
-Foreground:    #d4d4d4  ████  Light gray
-Accent:        #007acc  ████  Blue
-Accent Hover:  #0098ff  ████  Bright blue
-Secondary BG:  #2d2d30  ████  Dark gray
-Success:       #4caf50  ████  Green
-Warning:       #ff9800  ████  Orange
-Error:         #f44336  ████  Red
-```
+| Role | Color | Description |
+|------|-------|-------------|
+| Background | `#1e1e1e` | Dark charcoal |
+| Foreground | `#d4d4d4` | Light gray |
+| Accent | `#007acc` | Blue |
+| Accent Hover | `#0098ff` | Bright blue |
+| Secondary BG | `#2d2d30` | Dark gray |
+| Success | `#4caf50` | Green |
+| Warning | `#ff9800` | Orange |
+| Error | `#f44336` | Red |
 
 ### VS Code Light
-```
-Background:    #ffffff  ████  White
-Foreground:    #1e1e1e  ████  Dark charcoal
-Accent:        #007acc  ████  Blue
-Accent Hover:  #0098ff  ████  Bright blue
-Secondary BG:  #f3f3f3  ████  Light gray
-Success:       #388e3c  ████  Green
-Warning:       #f57c00  ████  Orange
-Error:         #d32f2f  ████  Red
-```
+| Role | Color | Description |
+|------|-------|-------------|
+| Background | `#ffffff` | White |
+| Foreground | `#1e1e1e` | Dark charcoal |
+| Accent | `#007acc` | Blue |
+| Accent Hover | `#0098ff` | Bright blue |
+| Secondary BG | `#f3f3f3` | Light gray |
+| Success | `#388e3c` | Green |
+| Warning | `#f57c00` | Orange |
+| Error | `#d32f2f` | Red |
 
 ### Dracula
-```
-Background:    #282a36  ████  Dark purple-gray
-Foreground:    #f8f8f2  ████  Off-white
-Accent:        #bd93f9  ████  Purple
-Accent Hover:  #ff79c6  ████  Pink
-Secondary BG:  #44475a  ████  Muted purple
-Success:       #50fa7b  ████  Bright green
-Warning:       #ffb86c  ████  Orange
-Error:         #ff5555  ████  Red
-```
+| Role | Color | Description |
+|------|-------|-------------|
+| Background | `#282a36` | Dark purple-gray |
+| Foreground | `#f8f8f2` | Off-white |
+| Accent | `#bd93f9` | Purple |
+| Accent Hover | `#ff79c6` | Pink |
+| Secondary BG | `#44475a` | Muted purple |
+| Success | `#50fa7b` | Bright green |
+| Warning | `#ffb86c` | Orange |
+| Error | `#ff5555` | Red |
 
 ### Nord
-```
-Background:    #2e3440  ████  Polar night
-Foreground:    #eceff4  ████  Snow storm
-Accent:        #88c0d0  ████  Frost blue
-Accent Hover:  #8fbcbb  ████  Teal
-Secondary BG:  #3b4252  ████  Dark gray-blue
-Success:       #a3be8c  ████  Aurora green
-Warning:       #ebcb8b  ████  Aurora yellow
-Error:         #bf616a  ████  Aurora red
-```
+| Role | Color | Description |
+|------|-------|-------------|
+| Background | `#2e3440` | Polar night |
+| Foreground | `#eceff4` | Snow storm |
+| Accent | `#88c0d0` | Frost blue |
+| Accent Hover | `#8fbcbb` | Teal |
+| Secondary BG | `#3b4252` | Dark gray-blue |
+| Success | `#a3be8c` | Aurora green |
+| Warning | `#ebcb8b` | Aurora yellow |
+| Error | `#bf616a` | Aurora red |
 
 ### Solarized Dark
-```
-Background:    #002b36  ████  Base03 (darkest)
-Foreground:    #839496  ████  Base0
-Accent:        #268bd2  ████  Blue
-Accent Hover:  #2aa198  ████  Cyan
-Secondary BG:  #073642  ████  Base02
-Success:       #859900  ████  Green
-Warning:       #b58900  ████  Yellow
-Error:         #dc322f  ████  Red
-```
+| Role | Color | Description |
+|------|-------|-------------|
+| Background | `#002b36` | Base03 (darkest) |
+| Foreground | `#839496` | Base0 |
+| Accent | `#268bd2` | Blue |
+| Accent Hover | `#2aa198` | Cyan |
+| Secondary BG | `#073642` | Base02 |
+| Success | `#859900` | Green |
+| Warning | `#b58900` | Yellow |
+| Error | `#dc322f` | Red |
 
 ### Solarized Light
-```
-Background:    #fdf6e3  ████  Base3 (lightest)
-Foreground:    #657b83  ████  Base00
-Accent:        #268bd2  ████  Blue
-Accent Hover:  #2aa198  ████  Cyan
-Secondary BG:  #eee8d5  ████  Base2
-Success:       #859900  ████  Green
-Warning:       #b58900  ████  Yellow
-Error:         #dc322f  ████  Red
-```
+| Role | Color | Description |
+|------|-------|-------------|
+| Background | `#fdf6e3` | Base3 (lightest) |
+| Foreground | `#657b83` | Base00 |
+| Accent | `#268bd2` | Blue |
+| Accent Hover | `#2aa198` | Cyan |
+| Secondary BG | `#eee8d5` | Base2 |
+| Success | `#859900` | Green |
+| Warning | `#b58900` | Yellow |
+| Error | `#dc322f` | Red |
 
 ### High Contrast
-```
-Background:    #000000  ████  Pure black
-Foreground:    #ffffff  ████  Pure white
-Accent:        #00ff00  ████  Bright green
-Accent Hover:  #ffff00  ████  Yellow
-Secondary BG:  #1a1a1a  ████  Near-black
-Success:       #00ff00  ████  Bright green
-Warning:       #ffff00  ████  Yellow
-Error:         #ff0000  ████  Bright red
-```
+| Role | Color | Description |
+|------|-------|-------------|
+| Background | `#000000` | Pure black |
+| Foreground | `#ffffff` | Pure white |
+| Accent | `#00ff00` | Bright green |
+| Accent Hover | `#ffff00` | Yellow |
+| Secondary BG | `#1a1a1a` | Near-black |
+| Success | `#00ff00` | Bright green |
+| Warning | `#ffff00` | Yellow |
+| Error | `#ff0000` | Bright red |
 
 > 💡 **Tip:** Theme changes apply immediately. Press `Ctrl+T` to cycle through themes.
+> 
+> **Note:** GitHub renders color chips next to hex codes. In other viewers, reference the description column.
 
 ---
 
